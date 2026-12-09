@@ -1,0 +1,14 @@
+{
+  "note": "Deployments this package knows: where the standalone verifier starts reading. An entry here is a convenience, not a trust anchor (the code at each address is still compared with pins.json).",
+  "deployments": [
+    {
+      "name": "grift.world/pq-account/v2 on chain 46630",
+      "chainId": 46630,
+      "factory": "0x34f851113eedfd741103ed0b873faa00ec3de5ca",
+      "registry": "0x8c5a75b29c88145260e836d6ff120fbe989e93ac",
+      "verifier": "0xf492c54600637d7039676141699011237e59061b",
+      "helper": "0x0fcacc52c2b0b5036b03ef0a7a5c79eeb773f534",
+      "fromBlock": "163121632"
+    }
+  ]
+}

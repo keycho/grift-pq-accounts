@@ -1,0 +1,17 @@
+node_modules/
+*.tgz
+
+# keys and tokens never belong in a repository
+*.key
+*.token
+*.signer-token
+*.pem
+.env
+.env.*
+owner*.json
+recovery*.json
+operator*.json
+agent*.json
+gas*.json
+*.keyfile
+keys/

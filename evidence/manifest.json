@@ -1,0 +1,1483 @@
+{
+ "type": "grift.world/pq-account/release/v1",
+ "title": "GRIFT PQ accounts: Robinhood Chain testnet release",
+ "status": "testnet; unaudited; test tokens with no value",
+ "protocol": "grift.world/pq-account/v2",
+ "network": {
+  "name": "Robinhood Chain testnet",
+  "chainId": 46630,
+  "rpc": "https://rpc.testnet.chain.robinhood.com",
+  "explorer": "https://explorer.testnet.chain.robinhood.com"
+ },
+ "run": {
+  "startedAt": "2026-12-09T21:37:21.531Z",
+  "finishedAt": "2026-12-09T21:42:52.596Z",
+  "revision": "b2e311126843c09bfba6a9ded1d273a123f6df92",
+  "revisionNote": "the commit the contracts and tools were built from for this run",
+  "relayer": "0x546E89213Cf9a7122b4d0b2aE5590A0F09043899",
+  "relayerSpentWei": "1682840740000000",
+  "recoveryDelaySeconds": 60,
+  "note": "One scripted run by GRIFT's lifecycle tool with a deterministic client. No AI model took part, and nothing is running now."
+ },
+ "account": "0x86491E3628a6d48C217B53200c22eB5B50cAA3C3",
+ "secondAccount": "0x740686F1a1ACD4448c09eA861d37797A891a4dCA",
+ "token": "0x38fcade7ef52bc42e59c359b5ffaab5b0b29db4e",
+ "keys": {
+  "owner": "0xbe6f43ef012a30b611cb7206fc8e28c195f33c298a3dd3ce9de50728d46616de",
+  "recovery": "0x811fa7cc2bf8160e858f9cc0fddb6593e2ae7df8d1b633079144bd0c7f211930",
+  "operator": "0xf6b0f1657f8d5987d564f70c45700b2a50e4203a1f3b57269edbbca42014c72c",
+  "operator2": "0x2800b7473ef709a2d6f2285c94ca5235102224301a9dea0fbacb082b82bb8966",
+  "owner2": "0x1cd9b689b8419342b3a3c67bc5d8f6ca5450653a5357bbc8b176889de0363e96",
+  "owner3": "0xde444753de32ea31002b5dc5097fab83d1a61461746111ea46afd91d3ea8199f",
+  "recovery3": "0x1e04be67655e5f99c79089ad707ae70791965a778bdd2228459b41e567b7b5ca",
+  "stranger": "0xadc03e424660e217f594d82b26a9f5adf2998633cc35c1572d0c44d8ca7ff6ee"
+ },
+ "keyNames": {
+  "0xbe6f43ef012a30b611cb7206fc8e28c195f33c298a3dd3ce9de50728d46616de": "owner",
+  "0x811fa7cc2bf8160e858f9cc0fddb6593e2ae7df8d1b633079144bd0c7f211930": "recovery",
+  "0xf6b0f1657f8d5987d564f70c45700b2a50e4203a1f3b57269edbbca42014c72c": "operator",
+  "0x2800b7473ef709a2d6f2285c94ca5235102224301a9dea0fbacb082b82bb8966": "operator2",
+  "0x1cd9b689b8419342b3a3c67bc5d8f6ca5450653a5357bbc8b176889de0363e96": "owner2",
+  "0xde444753de32ea31002b5dc5097fab83d1a61461746111ea46afd91d3ea8199f": "owner3",
+  "0x1e04be67655e5f99c79089ad707ae70791965a778bdd2228459b41e567b7b5ca": "recovery3",
+  "0xadc03e424660e217f594d82b26a9f5adf2998633cc35c1572d0c44d8ca7ff6ee": "stranger"
+ },
+ "contracts": [
+  {
+   "name": "PQAccount (this account)",
+   "role": "A 45-byte minimal clone (EIP-1167) that runs the implementation below. Its code hash is that of the clone.",
+   "address": "0x86491E3628a6d48C217B53200c22eB5B50cAA3C3",
+   "deployTx": "0x23e055c38c69ce57e22357feeb5c86cfdabef3e5399c07071f4ff14365f15516",
+   "block": "163121831",
+   "codeHash": "0x957520f41e999c28ae01561d4b1707816a127b715abfbccd21819ed1d6b4e9a4",
+   "pinned": null,
+   "pinMatches": null,
+   "source": {
+    "status": "clone",
+    "note": "EIP-1167 clone; the explorer shows it as a proxy of the verified implementation.",
+    "url": "https://explorer.testnet.chain.robinhood.com/address/0x86491E3628a6d48C217B53200c22eB5B50cAA3C3?tab=contract",
+    "where": "explorer"
+   }
+  },
+  {
+   "name": "PQAccount implementation",
+   "role": "The account rules: grants, payments, revocation, rotation, recovery.",
+   "address": "0x5740ff9fCB7F3B5C093321D379C105a997216C91",
+   "deployTx": "0xbedd2d78a9a1ba7f0e3ec88b4c13d3b88756e6146a5a6841a7be466efc4c47f2",
+   "block": "163121647",
+   "codeHash": "0xf1c759cd56e801a21faa1819a9c7458b9e9d54adbf9b18ac001a9520cf120d10",
+   "pinned": "0x912116fde3263ad8653d0028e400211e2981c7e00fe2bdfe2197edc09f16a62e",
+   "pinMatches": true,
+   "source": {
+    "status": "exact_match",
+    "where": "Sourcify record",
+    "url": "https://repo.sourcify.dev/46630/0x5740ff9fCB7F3B5C093321D379C105a997216C91",
+    "api": "https://sourcify.dev/server/v2/contract/46630/0x5740ff9fCB7F3B5C093321D379C105a997216C91",
+    "explorer": "https://explorer.testnet.chain.robinhood.com/address/0x5740ff9fCB7F3B5C093321D379C105a997216C91?tab=contract",
+    "explorerVerified": true,
+    "note": "Runtime exact match. It was created inside the factory's deployment, so it has no creation transaction of its own to match."
+   }
+  },
+  {
+   "name": "PQAccountFactory",
+   "role": "Makes accounts at addresses computed from their first keys.",
+   "address": "0x34f851113eedfd741103Ed0b873FAa00ec3de5CA",
+   "deployTx": "0xbedd2d78a9a1ba7f0e3ec88b4c13d3b88756e6146a5a6841a7be466efc4c47f2",
+   "block": "163121647",
+   "codeHash": "0xfb2ba7f3f174b602120a0f2741b10075a9fd3667e02eb842ceac52cb626d660f",
+   "pinned": "0x5381a6a01e2a3d755619167ff6c8a615d7a70c7a2f9b1a3ec4dbc76f87de83e7",
+   "pinMatches": true,
+   "source": {
+    "status": "exact_match",
+    "where": "Sourcify record",
+    "url": "https://repo.sourcify.dev/46630/0x34f851113eedfd741103Ed0b873FAa00ec3de5CA",
+    "api": "https://sourcify.dev/server/v2/contract/46630/0x34f851113eedfd741103Ed0b873FAa00ec3de5CA",
+    "explorer": "https://explorer.testnet.chain.robinhood.com/address/0x34f851113eedfd741103Ed0b873FAa00ec3de5CA?tab=contract",
+    "explorerVerified": true
+   }
+  },
+  {
+   "name": "PQKeyRegistry",
+   "role": "Derives a key's on-chain form from its FIPS 204 public key; refuses malformed keys. New in version 2.",
+   "address": "0x8C5A75b29c88145260E836d6FF120fbe989E93Ac",
+   "deployTx": "0xc607badfe3066b21d4d27869700db8f856fb8fa59638efd223276ffe9a8338b4",
+   "block": "163121632",
+   "codeHash": "0xdd35db0d45e6ba346e046752379777ef66eed93cf533629fcc7ad3cc64512ea0",
+   "pinned": "0x7da25fbe9448d78daec8261301d46572f3493600f8773d59c68d9fd9d4fd7581",
+   "pinMatches": true,
+   "source": {
+    "status": "exact_match",
+    "where": "Sourcify record",
+    "url": "https://repo.sourcify.dev/46630/0x8C5A75b29c88145260E836d6FF120fbe989E93Ac",
+    "api": "https://sourcify.dev/server/v2/contract/46630/0x8C5A75b29c88145260E836d6FF120fbe989E93Ac",
+    "explorer": "https://explorer.testnet.chain.robinhood.com/address/0x8C5A75b29c88145260E836d6FF120fbe989E93Ac?tab=contract",
+    "explorerVerified": true
+   }
+  },
+  {
+   "name": "ML-DSA-65 verifier",
+   "role": "ZKNOX_dilithium65 from ETHDILITHIUM (MIT), vendored unchanged. Unaudited.",
+   "address": "0xf492c54600637d7039676141699011237E59061B",
+   "deployTx": "0xcab797fe62bc5d734ee840e2bfd49fc574d32e3f04f2443164466b0ecfc35339",
+   "block": "163121622",
+   "codeHash": "0xee3683c9dacf78bcbfde06dd6976bf75b381d12f5072f5b488c22319744b69a8",
+   "pinned": "0x32a5b266b2775f452841f6bab7e3c4212af79518f7c81aa9ba2291fa569d9973",
+   "pinMatches": true,
+   "source": {
+    "status": "exact_match",
+    "where": "Sourcify record",
+    "url": "https://repo.sourcify.dev/46630/0xf492c54600637d7039676141699011237E59061B",
+    "api": "https://sourcify.dev/server/v2/contract/46630/0xf492c54600637d7039676141699011237E59061B",
+    "explorer": "https://explorer.testnet.chain.robinhood.com/address/0xf492c54600637d7039676141699011237E59061B?tab=contract",
+    "explorerVerified": true
+   }
+  },
+  {
+   "name": "Keccak-f[1600] helper",
+   "role": "Hand-written bytecode the verifier and registry call for SHAKE. Pinned by code hash; it has no Solidity source to verify.",
+   "address": "0x0fcAcC52c2b0b5036b03EF0A7A5c79eeB773f534",
+   "deployTx": "0xb12c12bf278511d0aa85a3cd2cdb685a45c35bb7073b0b51a8bf37858c4deea9",
+   "block": "163121607",
+   "codeHash": "0x4afb4435879cdf8e50474c7aab2bc3a679caed432550ad6dba64f509309a817b",
+   "pinned": "0x4afb4435879cdf8e50474c7aab2bc3a679caed432550ad6dba64f509309a817b",
+   "pinMatches": true,
+   "source": {
+    "status": "pinned",
+    "note": "Raw bytecode from ETHDILITHIUM, no Solidity source. Compare keccak256 of its code with the pinned hash."
+   }
+  },
+  {
+   "name": "Test token (PQT)",
+   "role": "A plain ERC-20 with open minting, for this run only. No value.",
+   "address": "0x38fcade7ef52bc42e59c359b5ffaab5b0b29db4e",
+   "deployTx": "0x463345005d56f795c61b6ba5c877eb8d0e24b8c38f36601c1d530bac340efd57",
+   "block": "163121671",
+   "codeHash": "0xbd4da697431cf1aed92840a8152fd44a5895ef93d2b7abb45973b4d2e70438aa",
+   "pinned": null,
+   "pinMatches": null,
+   "source": {
+    "status": "exact_match",
+    "where": "Sourcify record",
+    "url": "https://repo.sourcify.dev/46630/0x38fcAde7ef52BC42e59c359B5fFaab5B0b29dB4e",
+    "api": "https://sourcify.dev/server/v2/contract/46630/0x38fcAde7ef52BC42e59c359B5fFaab5B0b29dB4e",
+    "explorer": "https://explorer.testnet.chain.robinhood.com/address/0x38fcAde7ef52BC42e59c359B5fFaab5B0b29dB4e?tab=contract",
+    "explorerVerified": true
+   }
+  }
+ ],
+ "counts": {
+  "acceptedOperations": 27,
+  "acceptedNote": "transactions that succeeded: key registrations, account creation, grants, payments, revocation, rotation, recovery, withdrawal",
+  "deliberateReverts": 40,
+  "revertsNote": "attempts the contracts were expected to refuse, each simulated first and then sent anyway; mined with status \"reverted\"",
+  "verifierChecks": {
+   "passed": 90,
+   "failed": 0,
+   "transactions": 18,
+   "signaturesReverifiedOffChain": 16,
+   "asOfBlock": "163123975",
+   "fromBlock": "163121632"
+  },
+  "modelTests": {
+   "note": "Results of the local checks at the revision of the run. None of these ran on the testnet. Reproduce with the commands in docs/pq-accounts/EVIDENCE.md.",
+   "revision": "b2e31112",
+   "foundry": {
+    "passed": 63,
+    "failed": 0,
+    "suites": 9,
+    "note": "real ML-DSA-65 signatures, no mocked verification; includes 3 invariants over random call sequences"
+   },
+   "tooling": {
+    "passed": 8,
+    "failed": 0
+   },
+   "differential": {
+    "traces": 12,
+    "steps": 3054,
+    "accepted": 840,
+    "rejected": 2214,
+    "mismatches": 0,
+    "seed": 20261209,
+    "note": "the same random calls sent to the contracts on a local chain, the Lean model and the JavaScript model; all three agreed on every step"
+   },
+   "lean": {
+    "theorems": 87,
+    "axiomChecked": 53,
+    "sorry": 0,
+    "toolchain": "Lean 4.36",
+    "note": "53 headline theorems have their axioms printed in the build: only Lean's standard three (propext, Classical.choice, Quot.sound) or fewer"
+   }
+  }
+ },
+ "lifecycle": {
+  "label": "Recorded testnet run",
+  "chapters": [
+   {
+    "id": "keys",
+    "title": "Seven keys are registered",
+    "plain": "Before an account can use a key, the key registry takes the standard ML-DSA-65 public key and derives the form the verifier reads, on chain. It refuses malformed keys, among them the all-zero key, for which anyone could make a passing signature.",
+    "items": [
+     {
+      "step": "register the owner public key (the registry derives its on-chain form)",
+      "ok": true,
+      "tx": "0x99966eafc0a86fc5fbc1e2b58fc00c6a8718b1b6d302f44263acea30d934d5b1",
+      "block": "163121704",
+      "gasUsed": "10356116",
+      "key": true
+     },
+     {
+      "step": "register the recovery public key (the registry derives its on-chain form)",
+      "ok": true,
+      "tx": "0xb76f8b2f00825a00ef05d3efe12b3d9a88a431086f423e3ec4191559c18d76be",
+      "block": "163121724",
+      "gasUsed": "10355893",
+      "key": false
+     },
+     {
+      "step": "register the operator public key (the registry derives its on-chain form)",
+      "ok": true,
+      "tx": "0x7cd81304eb7e9dc316584deb8a450ef99a3ad4bee71c4f02a49613e93fb22dde",
+      "block": "163121735",
+      "gasUsed": "10356459",
+      "key": false
+     },
+     {
+      "step": "register the operator2 public key (the registry derives its on-chain form)",
+      "ok": true,
+      "tx": "0xfa49f61b9aa47b3e1b367f6a0de353a7b921212340381ce5b8bf5e0e7b8995a9",
+      "block": "163121754",
+      "gasUsed": "10357104",
+      "key": false
+     },
+     {
+      "step": "register the owner2 public key (the registry derives its on-chain form)",
+      "ok": true,
+      "tx": "0x100a07b19a30484c5f34be91d63e8fd323a1803ae09940bd3312d81f7ab5a16e",
+      "block": "163121765",
+      "gasUsed": "10356857",
+      "key": false
+     },
+     {
+      "step": "register the owner3 public key (the registry derives its on-chain form)",
+      "ok": true,
+      "tx": "0x650e2b335ba7ff55bcc9a7e6399b52396f237d95e33a5fec8249f9c54e1e1dbc",
+      "block": "163121779",
+      "gasUsed": "10357257",
+      "key": false
+     },
+     {
+      "step": "register the recovery3 public key (the registry derives its on-chain form)",
+      "ok": true,
+      "tx": "0x7fe04afb041fb846e025c28ce9d6f5c51e583a1a0ffe803fafa99da7ccd896ff",
+      "block": "163121792",
+      "gasUsed": "10355610",
+      "key": false
+     },
+     {
+      "step": "registry: the all-zero public key",
+      "ok": false,
+      "error": "DegenerateKey",
+      "tx": "0x0a263e8a28e630cc9ef7d05731fe0fece93378b962f40136459c5c72d234fbe7",
+      "block": "163121800",
+      "gasUsed": "41410",
+      "key": true
+     },
+     {
+      "step": "registry: a public key whose t1 is zero (real rho)",
+      "ok": false,
+      "error": "DegenerateKey",
+      "tx": "0x5b732fca42a4e2050e30569346e35a9b87fd954d825009cb9e8eacaf3ffde587",
+      "block": "163121810",
+      "gasUsed": "42340",
+      "key": false
+     }
+    ]
+   },
+   {
+    "id": "create",
+    "title": "The account is created",
+    "plain": "A factory makes the account with an owner key and a separate recovery key. This is the address the rest of the run keeps. 1,000 test tokens are minted to it.",
+    "items": [
+     {
+      "step": "create an account owned by the all-zero key",
+      "ok": false,
+      "error": "KeyNotRegistered",
+      "tx": "0x5915605ac81d753d32eaaf3355c69079742968b91a0a895509325bca1fd87592",
+      "block": "163121818",
+      "gasUsed": "75868",
+      "key": true
+     },
+     {
+      "step": "create the account (owner and recovery keys bound in this transaction)",
+      "ok": true,
+      "tx": "0x23e055c38c69ce57e22357feeb5c86cfdabef3e5399c07071f4ff14365f15516",
+      "block": "163121831",
+      "gasUsed": "147202",
+      "created": "0x86491E3628a6d48C217B53200c22eB5B50cAA3C3",
+      "call": "create (through the factory)",
+      "time": 1796852290,
+      "after": {
+       "epoch": 0,
+       "ownerKeyHash": "0xbe6f43ef012a30b611cb7206fc8e28c195f33c298a3dd3ce9de50728d46616de",
+       "recoveryKeyHash": "0x811fa7cc2bf8160e858f9cc0fddb6593e2ae7df8d1b633079144bd0c7f211930",
+       "ownerNonce": "0",
+       "recoveryNonce": "0",
+       "pendingRecovery": null,
+       "pendingRecoveryKey": null,
+       "grants": []
+      },
+      "key": true
+     },
+     {
+      "step": "mint 1,000 test tokens to the account",
+      "ok": true,
+      "tx": "0x976b5a02fd4891bbbe8d5419fcf98a5a1b764888ebb985fa96674176d30a58bc",
+      "block": "163121855",
+      "gasUsed": "68089",
+      "key": true
+     }
+    ]
+   },
+   {
+    "id": "grant",
+    "title": "The owner grants limited spending authority",
+    "plain": "The owner key signs one grant for an operator key (the agent): this token, two named recipients, at most 100 a payment, 250 in total, for seven days. The operator cannot write its own grant, and a grant cannot name a key the registry has not accepted.",
+    "items": [
+     {
+      "step": "grant signed by the operator key",
+      "ok": false,
+      "error": "WrongKey",
+      "tx": "0xf5120100d6d51a99bafcafccd79850a78620c6d22803310674853051b5a46682",
+      "block": "163121872",
+      "gasUsed": "1370730",
+      "key": true
+     },
+     {
+      "step": "owner grants to the all-zero key",
+      "ok": false,
+      "error": "KeyNotRegistered",
+      "tx": "0x8db2917cfdbb2ea8e1b89e6e0e8529d2b45074f38e6a508ebf20ee85476e2efb",
+      "block": "163121886",
+      "gasUsed": "1370880",
+      "key": false
+     },
+     {
+      "step": "owner grants to a real key nobody registered",
+      "ok": false,
+      "error": "KeyNotRegistered",
+      "tx": "0x97a065669b9ed5e292cf3e6de6ab6504ea38a918adbe5aad808bd6c0fc3b04ae",
+      "block": "163121902",
+      "gasUsed": "1371390",
+      "key": false
+     },
+     {
+      "step": "owner grants: 250 total, 100 a payment, to alice and bob, for 7 days",
+      "ok": true,
+      "tx": "0x67dc53327937fe66e9c7b69bd5ca96e6aa6740494128240a5662ce6ad898174b",
+      "block": "163121919",
+      "gasUsed": "2107957",
+      "call": "grant",
+      "time": 1796852311,
+      "after": {
+       "epoch": 0,
+       "ownerKeyHash": "0xbe6f43ef012a30b611cb7206fc8e28c195f33c298a3dd3ce9de50728d46616de",
+       "recoveryKeyHash": "0x811fa7cc2bf8160e858f9cc0fddb6593e2ae7df8d1b633079144bd0c7f211930",
+       "ownerNonce": "1",
+       "recoveryNonce": "0",
+       "pendingRecovery": null,
+       "pendingRecoveryKey": null,
+       "grants": [
+        {
+         "grantId": "0x71b94a5011ed2a56cb43704dbe78337c98d1d85515fa5835fbefe7b9ef4dce41",
+         "operatorKeyHash": "0xf6b0f1657f8d5987d564f70c45700b2a50e4203a1f3b57269edbbca42014c72c",
+         "spent": "0",
+         "totalAllowance": "250000000",
+         "maxPerPayment": "100000000",
+         "revoked": false,
+         "epoch": 0,
+         "live": true
+        }
+       ]
+      },
+      "key": true
+     }
+    ]
+   },
+   {
+    "id": "pay",
+    "title": "The operator makes the permitted 40-token payment",
+    "plain": "The operator key signs \"pay alice 40\". A relayer with no authority submits it. The contract checks the ML-DSA-65 signature and the grant in the same transaction, then moves the tokens.",
+    "items": [
+     {
+      "step": "operator pays alice 40",
+      "ok": true,
+      "tx": "0x2c0583e4369d271e2b04a539ac6c1c32f10417437e80dee263f88ee5daffc045",
+      "block": "163121935",
+      "gasUsed": "1869131",
+      "balances": {
+       "accountBefore": "1000000000",
+       "accountAfter": "960000000",
+       "aliceBefore": "0",
+       "aliceAfter": "40000000"
+      },
+      "call": "pay",
+      "time": 1796852316,
+      "after": {
+       "epoch": 0,
+       "ownerKeyHash": "0xbe6f43ef012a30b611cb7206fc8e28c195f33c298a3dd3ce9de50728d46616de",
+       "recoveryKeyHash": "0x811fa7cc2bf8160e858f9cc0fddb6593e2ae7df8d1b633079144bd0c7f211930",
+       "ownerNonce": "1",
+       "recoveryNonce": "0",
+       "pendingRecovery": null,
+       "pendingRecoveryKey": null,
+       "grants": [
+        {
+         "grantId": "0x71b94a5011ed2a56cb43704dbe78337c98d1d85515fa5835fbefe7b9ef4dce41",
+         "operatorKeyHash": "0xf6b0f1657f8d5987d564f70c45700b2a50e4203a1f3b57269edbbca42014c72c",
+         "spent": "40000000",
+         "totalAllowance": "250000000",
+         "maxPerPayment": "100000000",
+         "revoked": false,
+         "epoch": 0,
+         "live": true
+        }
+       ]
+      },
+      "key": true
+     }
+    ]
+   },
+   {
+    "id": "refuse",
+    "title": "Payments outside the grant are refused",
+    "plain": "The same payment again, a changed amount, a changed recipient, a damaged signature, a recipient the grant does not list, more than the limit, more than what is left, the wrong key, the same message on another account, an expired message: each is refused. Two more payments inside the grant go through, and they use the budget up to 170 of 250.",
+    "items": [
+     {
+      "step": "replay of the payment just made",
+      "ok": false,
+      "error": "BadSignature",
+      "tx": "0x51bf52a98bc8208f6e5cd4ed055b769432b81651050394d1ab2bff5c542b4c7e",
+      "block": "163121954",
+      "gasUsed": "1812778",
+      "key": true
+     },
+     {
+      "step": "amount altered after signing (30 -> 31)",
+      "ok": false,
+      "error": "BadSignature",
+      "tx": "0x7486e2d634204dca8c09fd814386352ca192a816cf44852603d88efcada4136c",
+      "block": "163121969",
+      "gasUsed": "1811445",
+      "key": true
+     },
+     {
+      "step": "recipient altered after signing (bob -> alice)",
+      "ok": false,
+      "error": "BadSignature",
+      "tx": "0x22804e0c42d29964adee8098e0a8d4bd78501cf905dd8291440f38969266c540",
+      "block": "163121980",
+      "gasUsed": "1811457",
+      "key": false
+     },
+     {
+      "step": "deadline extended after signing",
+      "ok": false,
+      "error": "BadSignature",
+      "tx": "0xd09272cb986ac619629a414efae3cbddd930c32ab6122f1aef9ecfedb7971a63",
+      "block": "163121995",
+      "gasUsed": "1811445",
+      "key": false
+     },
+     {
+      "step": "one hex digit of the signature changed",
+      "ok": false,
+      "error": "BadSignature",
+      "tx": "0x3d5f5d78a12ea69c8cbb12397cd487fae50dec2289ad4947571d5fc76208556c",
+      "block": "163122009",
+      "gasUsed": "1811445",
+      "key": false
+     },
+     {
+      "step": "signature removed",
+      "ok": false,
+      "error": "BadSignature",
+      "tx": "0x119f7f5a93eb3c91b2ddddd1f2d15f657b7580ca87feaeb1d8c897c3800276ae",
+      "block": "163122017",
+      "gasUsed": "1233710",
+      "key": false
+     },
+     {
+      "step": "payment to a recipient outside the mandate",
+      "ok": false,
+      "error": "NotRecipient",
+      "tx": "0x824a57ebf6bb9066ab16fbbec83bc34fefd2361344e5ec6718a3487e7af227a7",
+      "block": "163122030",
+      "gasUsed": "1365270",
+      "key": true
+     },
+     {
+      "step": "payment above the per-payment limit (101)",
+      "ok": false,
+      "error": "OverPaymentLimit",
+      "tx": "0xf3a018f1ec9527a918a858c51b0ab8909d3f1b48ef757d38b87ab976a9ff2f96",
+      "block": "163122051",
+      "gasUsed": "1365570",
+      "key": true
+     },
+     {
+      "step": "payment signed by a stranger's key",
+      "ok": false,
+      "error": "WrongKey",
+      "tx": "0xfc8b57814a680613ecc216aa8cbcd31ff959bf44f6f36207348090434b49f800",
+      "block": "163122062",
+      "gasUsed": "1366470",
+      "key": false
+     },
+     {
+      "step": "payment signed by the owner key",
+      "ok": false,
+      "error": "WrongKey",
+      "tx": "0x36e2517724698bfcfa14407f448a55ffb649154836d2d5e5c42abce6a1dab457",
+      "block": "163122076",
+      "gasUsed": "1365630",
+      "key": false
+     },
+     {
+      "step": "operator key signs a withdrawal",
+      "ok": false,
+      "error": "WrongKey",
+      "tx": "0xbb9443d520aca85451014cc98bd3f3ae97f6efb4f01c0415e743494beccc7f48",
+      "block": "163122086",
+      "gasUsed": "1364850",
+      "key": false
+     },
+     {
+      "step": "operator key signs a wider grant for itself",
+      "ok": false,
+      "error": "WrongKey",
+      "tx": "0xdf5f17c854bba5968a4e52e170bd3b635b8b49a4094326ec727512799e19cdcd",
+      "block": "163122096",
+      "gasUsed": "1370040",
+      "key": false
+     },
+     {
+      "step": "operator key tries to start a recovery",
+      "ok": false,
+      "error": "WrongKey",
+      "tx": "0xe6ef88b39c89537b1dcc62b4d87f6aec9ff917a25666e428aa7167328624bd99",
+      "block": "163122106",
+      "gasUsed": "1365820",
+      "key": false
+     },
+     {
+      "step": "create a second account with the same keys (for the cross-account replay test)",
+      "ok": true,
+      "tx": "0x9c7af8dec2fc738d3166c0a902c6f6d034c0a190742de52d1ab503f084019ecd",
+      "block": "163122123",
+      "gasUsed": "147202",
+      "created": "0x740686F1a1ACD4448c09eA861d37797A891a4dCA",
+      "key": false
+     },
+     {
+      "step": "owner's grant for account 1 replayed on account 2",
+      "ok": false,
+      "error": "BadSignature",
+      "tx": "0x8179fbc8918090068ce4756d3df8a0377ac6b9e955d276cc42940deb0e31868d",
+      "block": "163122137",
+      "gasUsed": "1900206",
+      "key": false
+     },
+     {
+      "step": "operator pays bob 30 (the untampered authorization)",
+      "ok": true,
+      "tx": "0x4905b0cb6d9a64cc8620873ba338e37b9423a4822e2786ad93f1790b24d60382",
+      "block": "163122148",
+      "gasUsed": "1850698",
+      "call": "pay",
+      "time": 1796852369,
+      "after": {
+       "epoch": 0,
+       "ownerKeyHash": "0xbe6f43ef012a30b611cb7206fc8e28c195f33c298a3dd3ce9de50728d46616de",
+       "recoveryKeyHash": "0x811fa7cc2bf8160e858f9cc0fddb6593e2ae7df8d1b633079144bd0c7f211930",
+       "ownerNonce": "1",
+       "recoveryNonce": "0",
+       "pendingRecovery": null,
+       "pendingRecoveryKey": null,
+       "grants": [
+        {
+         "grantId": "0x71b94a5011ed2a56cb43704dbe78337c98d1d85515fa5835fbefe7b9ef4dce41",
+         "operatorKeyHash": "0xf6b0f1657f8d5987d564f70c45700b2a50e4203a1f3b57269edbbca42014c72c",
+         "spent": "70000000",
+         "totalAllowance": "250000000",
+         "maxPerPayment": "100000000",
+         "revoked": false,
+         "epoch": 0,
+         "live": true
+        }
+       ]
+      },
+      "key": false
+     },
+     {
+      "step": "operator pays bob 100",
+      "ok": true,
+      "tx": "0x0ed6d049ec54e4eb3dfdfde3657fe7ff6a6fb9af69899b6eb6cea4d20b15d56c",
+      "block": "163122156",
+      "gasUsed": "1833918",
+      "call": "pay",
+      "time": 1796852373,
+      "after": {
+       "epoch": 0,
+       "ownerKeyHash": "0xbe6f43ef012a30b611cb7206fc8e28c195f33c298a3dd3ce9de50728d46616de",
+       "recoveryKeyHash": "0x811fa7cc2bf8160e858f9cc0fddb6593e2ae7df8d1b633079144bd0c7f211930",
+       "ownerNonce": "1",
+       "recoveryNonce": "0",
+       "pendingRecovery": null,
+       "pendingRecoveryKey": null,
+       "grants": [
+        {
+         "grantId": "0x71b94a5011ed2a56cb43704dbe78337c98d1d85515fa5835fbefe7b9ef4dce41",
+         "operatorKeyHash": "0xf6b0f1657f8d5987d564f70c45700b2a50e4203a1f3b57269edbbca42014c72c",
+         "spent": "170000000",
+         "totalAllowance": "250000000",
+         "maxPerPayment": "100000000",
+         "revoked": false,
+         "epoch": 0,
+         "live": true
+        }
+       ]
+      },
+      "key": true
+     },
+     {
+      "step": "payment above what is left (81 of 80)",
+      "ok": false,
+      "error": "OverAllowance",
+      "tx": "0xae93e91bd3cce9f7290a2e4d2269120a9c1b41e2d963c1712c375feb80708895",
+      "block": "163122169",
+      "gasUsed": "1365540",
+      "key": true
+     },
+     {
+      "step": "owner withdrawal with its deadline extended after signing",
+      "ok": false,
+      "error": "BadSignature",
+      "tx": "0x6c4c390f4e69ddbffae6a3261ba90bbab29f05afeaa5699c0405571e5f678b95",
+      "block": "163122190",
+      "gasUsed": "1807118",
+      "key": false
+     },
+     {
+      "step": "owner withdrawal presented after its deadline",
+      "ok": false,
+      "error": "Expired",
+      "tx": "0x987eb3af52e8001208475682e62023c9e75c453f7b1f726504d03725b6512b3d",
+      "block": "163122278",
+      "gasUsed": "1365690",
+      "key": false
+     }
+    ]
+   },
+   {
+    "id": "rekey",
+    "title": "The operator key is replaced; the budget is not reset",
+    "plain": "The owner swaps the agent's key for a new one. The old key stops working at once. The new key inherits what was left of the budget, no more.",
+    "items": [
+     {
+      "step": "owner re-keys the grant to a fresh operator key",
+      "ok": true,
+      "tx": "0x12deae0fe0b339927e52c20629731a952b0d51d9153b1c4b4e9386aa31c2cc3c",
+      "block": "163122303",
+      "gasUsed": "1824250",
+      "call": "rekeyGrant",
+      "time": 1796852408,
+      "after": {
+       "epoch": 0,
+       "ownerKeyHash": "0xbe6f43ef012a30b611cb7206fc8e28c195f33c298a3dd3ce9de50728d46616de",
+       "recoveryKeyHash": "0x811fa7cc2bf8160e858f9cc0fddb6593e2ae7df8d1b633079144bd0c7f211930",
+       "ownerNonce": "2",
+       "recoveryNonce": "0",
+       "pendingRecovery": null,
+       "pendingRecoveryKey": null,
+       "grants": [
+        {
+         "grantId": "0x71b94a5011ed2a56cb43704dbe78337c98d1d85515fa5835fbefe7b9ef4dce41",
+         "operatorKeyHash": "0x2800b7473ef709a2d6f2285c94ca5235102224301a9dea0fbacb082b82bb8966",
+         "spent": "170000000",
+         "totalAllowance": "250000000",
+         "maxPerPayment": "100000000",
+         "revoked": false,
+         "epoch": 0,
+         "live": true
+        }
+       ]
+      },
+      "key": true
+     },
+     {
+      "step": "old operator key's pending payment after rotation",
+      "ok": false,
+      "error": "WrongKey",
+      "tx": "0x618896bb16e800da4b7b78a676bae9c1642f46530f966e4ece80b7e0a6d7b77c",
+      "block": "163122318",
+      "gasUsed": "1365270",
+      "key": true
+     },
+     {
+      "step": "new operator key cannot exceed what was left before rotation (81 of 80)",
+      "ok": false,
+      "error": "OverAllowance",
+      "tx": "0xb43851c3f225a4cc77ab9f96f93af1f8724000587e82c997ccb78c6c9e4632e9",
+      "block": "163122342",
+      "gasUsed": "1366350",
+      "key": false
+     },
+     {
+      "step": "new operator key pays alice 50 (activity resumes, same account, same budget)",
+      "ok": true,
+      "tx": "0x02a0d4e9d1c45920fd7de6c2c2ca1c0b17b1d2fdb4d629b7fde2b30272023792",
+      "block": "163122362",
+      "gasUsed": "1837292",
+      "call": "pay",
+      "time": 1796852418,
+      "after": {
+       "epoch": 0,
+       "ownerKeyHash": "0xbe6f43ef012a30b611cb7206fc8e28c195f33c298a3dd3ce9de50728d46616de",
+       "recoveryKeyHash": "0x811fa7cc2bf8160e858f9cc0fddb6593e2ae7df8d1b633079144bd0c7f211930",
+       "ownerNonce": "2",
+       "recoveryNonce": "0",
+       "pendingRecovery": null,
+       "pendingRecoveryKey": null,
+       "grants": [
+        {
+         "grantId": "0x71b94a5011ed2a56cb43704dbe78337c98d1d85515fa5835fbefe7b9ef4dce41",
+         "operatorKeyHash": "0x2800b7473ef709a2d6f2285c94ca5235102224301a9dea0fbacb082b82bb8966",
+         "spent": "220000000",
+         "totalAllowance": "250000000",
+         "maxPerPayment": "100000000",
+         "revoked": false,
+         "epoch": 0,
+         "live": true
+        }
+       ]
+      },
+      "key": true
+     }
+    ]
+   },
+   {
+    "id": "revoke",
+    "title": "The operator's access is revoked, and an old authorization is rejected",
+    "plain": "The owner revokes the grant. A payment the operator signed before the revocation is submitted afterwards and refused, and so is a new one.",
+    "items": [
+     {
+      "step": "owner revokes the grant",
+      "ok": true,
+      "tx": "0x206c11a01c5a8ed99e83928267d3ee0f884d7d60b181385ab6abe50ddcc40538",
+      "block": "163122394",
+      "gasUsed": "1814668",
+      "call": "revoke",
+      "time": 1796852423,
+      "after": {
+       "epoch": 0,
+       "ownerKeyHash": "0xbe6f43ef012a30b611cb7206fc8e28c195f33c298a3dd3ce9de50728d46616de",
+       "recoveryKeyHash": "0x811fa7cc2bf8160e858f9cc0fddb6593e2ae7df8d1b633079144bd0c7f211930",
+       "ownerNonce": "3",
+       "recoveryNonce": "0",
+       "pendingRecovery": null,
+       "pendingRecoveryKey": null,
+       "grants": [
+        {
+         "grantId": "0x71b94a5011ed2a56cb43704dbe78337c98d1d85515fa5835fbefe7b9ef4dce41",
+         "operatorKeyHash": "0x2800b7473ef709a2d6f2285c94ca5235102224301a9dea0fbacb082b82bb8966",
+         "spent": "220000000",
+         "totalAllowance": "250000000",
+         "maxPerPayment": "100000000",
+         "revoked": true,
+         "epoch": 0,
+         "live": false
+        }
+       ]
+      },
+      "key": true
+     },
+     {
+      "step": "payment signed before the revocation, submitted after",
+      "ok": false,
+      "error": "GrantNotLive",
+      "tx": "0x24f69a18515199fcd01bde4249c3c24392e9745db0045f2c670767c7575b415f",
+      "block": "163122409",
+      "gasUsed": "1365870",
+      "key": true
+     },
+     {
+      "step": "new payment on the revoked grant",
+      "ok": false,
+      "error": "GrantNotLive",
+      "tx": "0x5f4b7b3340c9c9b4c47e32d0e1cd0c1055d5d2a51ee8aad03ca10aeae332a8da",
+      "block": "163122424",
+      "gasUsed": "1365840",
+      "key": true
+     }
+    ]
+   },
+   {
+    "id": "rotate",
+    "title": "The owner key is rotated",
+    "plain": "The owner replaces its own key. The old owner key is refused from then on; the new one grants again and the agent pays under it. Same address.",
+    "items": [
+     {
+      "step": "owner rotates to the all-zero key",
+      "ok": false,
+      "error": "KeyNotRegistered",
+      "tx": "0xc239b7a1cdbd012f2bf5a2b34a620fce14e39a3d1f8e636cce831db87ff53db2",
+      "block": "163122441",
+      "gasUsed": "1365170",
+      "key": false
+     },
+     {
+      "step": "owner rotates to a fresh owner key (same account address)",
+      "ok": true,
+      "tx": "0x8fe999a771c19b47c2f222bd34e203ad757618d1362e168f11e870b9294f576e",
+      "block": "163122464",
+      "gasUsed": "1815959",
+      "call": "rotateOwner",
+      "time": 1796852437,
+      "after": {
+       "epoch": 0,
+       "ownerKeyHash": "0x1cd9b689b8419342b3a3c67bc5d8f6ca5450653a5357bbc8b176889de0363e96",
+       "recoveryKeyHash": "0x811fa7cc2bf8160e858f9cc0fddb6593e2ae7df8d1b633079144bd0c7f211930",
+       "ownerNonce": "4",
+       "recoveryNonce": "0",
+       "pendingRecovery": null,
+       "pendingRecoveryKey": null,
+       "grants": [
+        {
+         "grantId": "0x71b94a5011ed2a56cb43704dbe78337c98d1d85515fa5835fbefe7b9ef4dce41",
+         "operatorKeyHash": "0x2800b7473ef709a2d6f2285c94ca5235102224301a9dea0fbacb082b82bb8966",
+         "spent": "220000000",
+         "totalAllowance": "250000000",
+         "maxPerPayment": "100000000",
+         "revoked": true,
+         "epoch": 0,
+         "live": false
+        }
+       ]
+      },
+      "key": true
+     },
+     {
+      "step": "old owner key signs a withdrawal",
+      "ok": false,
+      "error": "WrongKey",
+      "tx": "0x4cdb0a0a5f127148438157f0eb0544b4716ddae0a04bb2b4a6b89499d0e0cc50",
+      "block": "163122486",
+      "gasUsed": "1365330",
+      "key": true
+     },
+     {
+      "step": "new owner key grants again",
+      "ok": true,
+      "tx": "0xe84cbaf91c525cd6298cb9adb46761f9362c66cb760c4cc04f72a4379546fd1c",
+      "block": "163122512",
+      "gasUsed": "2088477",
+      "call": "grant",
+      "time": 1796852445,
+      "after": {
+       "epoch": 0,
+       "ownerKeyHash": "0x1cd9b689b8419342b3a3c67bc5d8f6ca5450653a5357bbc8b176889de0363e96",
+       "recoveryKeyHash": "0x811fa7cc2bf8160e858f9cc0fddb6593e2ae7df8d1b633079144bd0c7f211930",
+       "ownerNonce": "5",
+       "recoveryNonce": "0",
+       "pendingRecovery": null,
+       "pendingRecoveryKey": null,
+       "grants": [
+        {
+         "grantId": "0x71b94a5011ed2a56cb43704dbe78337c98d1d85515fa5835fbefe7b9ef4dce41",
+         "operatorKeyHash": "0x2800b7473ef709a2d6f2285c94ca5235102224301a9dea0fbacb082b82bb8966",
+         "spent": "220000000",
+         "totalAllowance": "250000000",
+         "maxPerPayment": "100000000",
+         "revoked": true,
+         "epoch": 0,
+         "live": false
+        },
+        {
+         "grantId": "0x214c0a0312253fa43a20f395bafd01792a7de87d8a7370dea39437580dd06592",
+         "operatorKeyHash": "0x2800b7473ef709a2d6f2285c94ca5235102224301a9dea0fbacb082b82bb8966",
+         "spent": "0",
+         "totalAllowance": "250000000",
+         "maxPerPayment": "100000000",
+         "revoked": false,
+         "epoch": 0,
+         "live": true
+        }
+       ]
+      },
+      "key": true
+     },
+     {
+      "step": "operator pays alice 5 under the new grant",
+      "ok": true,
+      "tx": "0xf4aed5dc95b6b34530a192f43bc99fb7bcf7223bca3b454039629dfcb5fe12ad",
+      "block": "163122536",
+      "gasUsed": "1853155",
+      "call": "pay",
+      "time": 1796852449,
+      "after": {
+       "epoch": 0,
+       "ownerKeyHash": "0x1cd9b689b8419342b3a3c67bc5d8f6ca5450653a5357bbc8b176889de0363e96",
+       "recoveryKeyHash": "0x811fa7cc2bf8160e858f9cc0fddb6593e2ae7df8d1b633079144bd0c7f211930",
+       "ownerNonce": "5",
+       "recoveryNonce": "0",
+       "pendingRecovery": null,
+       "pendingRecoveryKey": null,
+       "grants": [
+        {
+         "grantId": "0x71b94a5011ed2a56cb43704dbe78337c98d1d85515fa5835fbefe7b9ef4dce41",
+         "operatorKeyHash": "0x2800b7473ef709a2d6f2285c94ca5235102224301a9dea0fbacb082b82bb8966",
+         "spent": "220000000",
+         "totalAllowance": "250000000",
+         "maxPerPayment": "100000000",
+         "revoked": true,
+         "epoch": 0,
+         "live": false
+        },
+        {
+         "grantId": "0x214c0a0312253fa43a20f395bafd01792a7de87d8a7370dea39437580dd06592",
+         "operatorKeyHash": "0x2800b7473ef709a2d6f2285c94ca5235102224301a9dea0fbacb082b82bb8966",
+         "spent": "5000000",
+         "totalAllowance": "250000000",
+         "maxPerPayment": "100000000",
+         "revoked": false,
+         "epoch": 0,
+         "live": true
+        }
+       ]
+      },
+      "key": true
+     }
+    ]
+   },
+   {
+    "id": "recover",
+    "title": "Control is recovered with the recovery key",
+    "plain": "The recovery key starts a recovery that names new owner and recovery keys. The owner can cancel it during the waiting period, and does so once. The second time it is left to run; after the delay anyone may finalize it. Every earlier key and every earlier grant is dead from that block.",
+    "items": [
+     {
+      "step": "recovery started by a stranger's key",
+      "ok": false,
+      "error": "WrongKey",
+      "tx": "0xfb9bb1dea877a80f47d922e766ab32664959469a7729b2910cd0bf97bd1e17c6",
+      "block": "163122557",
+      "gasUsed": "1366960",
+      "key": false
+     },
+     {
+      "step": "recovery started by the owner key",
+      "ok": false,
+      "error": "WrongKey",
+      "tx": "0x5a6c341e9294f0af2305d48c9a5623689b753bdb65e921dc0b91c1ace6bfc4ca",
+      "block": "163122574",
+      "gasUsed": "1366780",
+      "key": false
+     },
+     {
+      "step": "finalize with nothing pending",
+      "ok": false,
+      "error": "NothingPending",
+      "tx": "0x762a170c557133c3ca4cd6815324c471ff930f264866c7df7526daf066dcc996",
+      "block": "163122590",
+      "gasUsed": "28903",
+      "key": false
+     },
+     {
+      "step": "recovery key starts a recovery",
+      "ok": true,
+      "tx": "0xe12f7ff566fe56c5685f9f5d542291a94111efd358da0e86a3e839763ff39b85",
+      "block": "163122607",
+      "gasUsed": "1883116",
+      "call": "initiateRecovery",
+      "time": 1796852462,
+      "after": {
+       "epoch": 0,
+       "ownerKeyHash": "0x1cd9b689b8419342b3a3c67bc5d8f6ca5450653a5357bbc8b176889de0363e96",
+       "recoveryKeyHash": "0x811fa7cc2bf8160e858f9cc0fddb6593e2ae7df8d1b633079144bd0c7f211930",
+       "ownerNonce": "5",
+       "recoveryNonce": "1",
+       "pendingRecovery": {
+        "newOwnerKeyHash": "0xde444753de32ea31002b5dc5097fab83d1a61461746111ea46afd91d3ea8199f",
+        "newRecoveryKeyHash": "0x1e04be67655e5f99c79089ad707ae70791965a778bdd2228459b41e567b7b5ca",
+        "readyAt": 1796852522
+       },
+       "pendingRecoveryKey": null,
+       "grants": [
+        {
+         "grantId": "0x71b94a5011ed2a56cb43704dbe78337c98d1d85515fa5835fbefe7b9ef4dce41",
+         "operatorKeyHash": "0x2800b7473ef709a2d6f2285c94ca5235102224301a9dea0fbacb082b82bb8966",
+         "spent": "220000000",
+         "totalAllowance": "250000000",
+         "maxPerPayment": "100000000",
+         "revoked": true,
+         "epoch": 0,
+         "live": false
+        },
+        {
+         "grantId": "0x214c0a0312253fa43a20f395bafd01792a7de87d8a7370dea39437580dd06592",
+         "operatorKeyHash": "0x2800b7473ef709a2d6f2285c94ca5235102224301a9dea0fbacb082b82bb8966",
+         "spent": "5000000",
+         "totalAllowance": "250000000",
+         "maxPerPayment": "100000000",
+         "revoked": false,
+         "epoch": 0,
+         "live": true
+        }
+       ]
+      },
+      "key": false
+     },
+     {
+      "step": "finalize before the delay",
+      "ok": false,
+      "error": "TooEarly",
+      "tx": "0x4b461fac71bd04c39631cbf2498e91a6c159c33193542de65c3377d4c6d3b43f",
+      "block": "163122623",
+      "gasUsed": "28921",
+      "key": true
+     },
+     {
+      "step": "owner cancels it",
+      "ok": true,
+      "tx": "0x733679a73e082d1cc239b25b3ad3c3760145bad9aca3830d78d0e3430d8ff05b",
+      "block": "163122640",
+      "gasUsed": "1761787",
+      "call": "cancelRecovery",
+      "time": 1796852468,
+      "after": {
+       "epoch": 0,
+       "ownerKeyHash": "0x1cd9b689b8419342b3a3c67bc5d8f6ca5450653a5357bbc8b176889de0363e96",
+       "recoveryKeyHash": "0x811fa7cc2bf8160e858f9cc0fddb6593e2ae7df8d1b633079144bd0c7f211930",
+       "ownerNonce": "6",
+       "recoveryNonce": "1",
+       "pendingRecovery": null,
+       "pendingRecoveryKey": null,
+       "grants": [
+        {
+         "grantId": "0x71b94a5011ed2a56cb43704dbe78337c98d1d85515fa5835fbefe7b9ef4dce41",
+         "operatorKeyHash": "0x2800b7473ef709a2d6f2285c94ca5235102224301a9dea0fbacb082b82bb8966",
+         "spent": "220000000",
+         "totalAllowance": "250000000",
+         "maxPerPayment": "100000000",
+         "revoked": true,
+         "epoch": 0,
+         "live": false
+        },
+        {
+         "grantId": "0x214c0a0312253fa43a20f395bafd01792a7de87d8a7370dea39437580dd06592",
+         "operatorKeyHash": "0x2800b7473ef709a2d6f2285c94ca5235102224301a9dea0fbacb082b82bb8966",
+         "spent": "5000000",
+         "totalAllowance": "250000000",
+         "maxPerPayment": "100000000",
+         "revoked": false,
+         "epoch": 0,
+         "live": true
+        }
+       ]
+      },
+      "key": true
+     },
+     {
+      "step": "the cancelled recovery's authorization, replayed",
+      "ok": false,
+      "error": "BadSignature",
+      "tx": "0x6a8d5eea50a224918c549de98c37cb291110fc3410d4d16a2b1af86b53ddc175",
+      "block": "163122653",
+      "gasUsed": "1816924",
+      "key": false
+     },
+     {
+      "step": "recovery key starts a recovery again (ready at 1796852537)",
+      "ok": true,
+      "tx": "0xef19a3a31d0b5634dea2e255848e1dae30050e1672b0230345e3504fe5e53e47",
+      "block": "163122678",
+      "gasUsed": "1882020",
+      "call": "initiateRecovery",
+      "time": 1796852477,
+      "after": {
+       "epoch": 0,
+       "ownerKeyHash": "0x1cd9b689b8419342b3a3c67bc5d8f6ca5450653a5357bbc8b176889de0363e96",
+       "recoveryKeyHash": "0x811fa7cc2bf8160e858f9cc0fddb6593e2ae7df8d1b633079144bd0c7f211930",
+       "ownerNonce": "6",
+       "recoveryNonce": "2",
+       "pendingRecovery": {
+        "newOwnerKeyHash": "0xde444753de32ea31002b5dc5097fab83d1a61461746111ea46afd91d3ea8199f",
+        "newRecoveryKeyHash": "0x1e04be67655e5f99c79089ad707ae70791965a778bdd2228459b41e567b7b5ca",
+        "readyAt": 1796852537
+       },
+       "pendingRecoveryKey": null,
+       "grants": [
+        {
+         "grantId": "0x71b94a5011ed2a56cb43704dbe78337c98d1d85515fa5835fbefe7b9ef4dce41",
+         "operatorKeyHash": "0x2800b7473ef709a2d6f2285c94ca5235102224301a9dea0fbacb082b82bb8966",
+         "spent": "220000000",
+         "totalAllowance": "250000000",
+         "maxPerPayment": "100000000",
+         "revoked": true,
+         "epoch": 0,
+         "live": false
+        },
+        {
+         "grantId": "0x214c0a0312253fa43a20f395bafd01792a7de87d8a7370dea39437580dd06592",
+         "operatorKeyHash": "0x2800b7473ef709a2d6f2285c94ca5235102224301a9dea0fbacb082b82bb8966",
+         "spent": "5000000",
+         "totalAllowance": "250000000",
+         "maxPerPayment": "100000000",
+         "revoked": false,
+         "epoch": 0,
+         "live": true
+        }
+       ]
+      },
+      "key": true
+     },
+     {
+      "step": "finalize before the delay",
+      "ok": false,
+      "error": "TooEarly",
+      "tx": "0x9fa499d3ffb425fa12b6fc6d15e80871c74d52d76812c4341e7ee33fc4cb545e",
+      "block": "163122693",
+      "gasUsed": "28921",
+      "key": true
+     },
+     {
+      "step": "anyone finalizes the recovery after the delay",
+      "ok": true,
+      "tx": "0x6d3770741c54df8a148415a6baadcef77f455ac1fa57b54a74daadc93d70e82c",
+      "block": "163122944",
+      "gasUsed": "49248",
+      "call": "finalizeRecovery",
+      "time": 1796852540,
+      "after": {
+       "epoch": 1,
+       "ownerKeyHash": "0xde444753de32ea31002b5dc5097fab83d1a61461746111ea46afd91d3ea8199f",
+       "recoveryKeyHash": "0x1e04be67655e5f99c79089ad707ae70791965a778bdd2228459b41e567b7b5ca",
+       "ownerNonce": "6",
+       "recoveryNonce": "2",
+       "pendingRecovery": null,
+       "pendingRecoveryKey": null,
+       "grants": [
+        {
+         "grantId": "0x71b94a5011ed2a56cb43704dbe78337c98d1d85515fa5835fbefe7b9ef4dce41",
+         "operatorKeyHash": "0x2800b7473ef709a2d6f2285c94ca5235102224301a9dea0fbacb082b82bb8966",
+         "spent": "220000000",
+         "totalAllowance": "250000000",
+         "maxPerPayment": "100000000",
+         "revoked": true,
+         "epoch": 0,
+         "live": false
+        },
+        {
+         "grantId": "0x214c0a0312253fa43a20f395bafd01792a7de87d8a7370dea39437580dd06592",
+         "operatorKeyHash": "0x2800b7473ef709a2d6f2285c94ca5235102224301a9dea0fbacb082b82bb8966",
+         "spent": "5000000",
+         "totalAllowance": "250000000",
+         "maxPerPayment": "100000000",
+         "revoked": false,
+         "epoch": 0,
+         "live": false
+        }
+       ]
+      },
+      "key": true
+     },
+     {
+      "step": "old owner key's withdrawal signed before recovery",
+      "ok": false,
+      "error": "WrongKey",
+      "tx": "0xd0316ec1b37a97f46cd436097bcbca1e749c1b09301bd2ab4a27c29db9fbc68a",
+      "block": "163122956",
+      "gasUsed": "1366110",
+      "key": true
+     },
+     {
+      "step": "old operator's payment signed before recovery (its grant is dead)",
+      "ok": false,
+      "error": "GrantNotLive",
+      "tx": "0xebb4db6bfa0ac9695898ba7ded6b52a81aa28502bf3715c9e008bc5122cb7b85",
+      "block": "163122967",
+      "gasUsed": "1366080",
+      "key": true
+     },
+     {
+      "step": "old owner key signs a new grant after recovery",
+      "ok": false,
+      "error": "WrongKey",
+      "tx": "0xc7d4bd2777abea62e3940c167eb1c42ce5fb990d5b83cf66d7ea5283aac2d3c0",
+      "block": "163122979",
+      "gasUsed": "1371330",
+      "key": false
+     },
+     {
+      "step": "old recovery key starts another recovery",
+      "ok": false,
+      "error": "WrongKey",
+      "tx": "0xf4ce5d602579aca89f2387c146c914ad35275861b5e276a43d970970257833b4",
+      "block": "163122991",
+      "gasUsed": "1365670",
+      "key": false
+     },
+     {
+      "step": "old owner tries to re-key the dead grant",
+      "ok": false,
+      "error": "GrantNotLive",
+      "tx": "0x014fc7f6c646359baddbb7af57711eb06969ea3d45dc2bae2a2c02ad4c3febee",
+      "block": "163123008",
+      "gasUsed": "1366960",
+      "key": false
+     }
+    ]
+   },
+   {
+    "id": "after",
+    "title": "Same address, new keys, working again",
+    "plain": "The recovered owner key grants, the agent pays, and the owner withdraws what is left. The account address is the one from the second chapter.",
+    "items": [
+     {
+      "step": "recovered owner key grants",
+      "ok": true,
+      "tx": "0x1aa9cec6cfbe45806434f677d041722afa3c34ecc32ac9f87699aa0ed8d39534",
+      "block": "163123029",
+      "gasUsed": "2110575",
+      "call": "grant",
+      "time": 1796852561,
+      "after": {
+       "epoch": 1,
+       "ownerKeyHash": "0xde444753de32ea31002b5dc5097fab83d1a61461746111ea46afd91d3ea8199f",
+       "recoveryKeyHash": "0x1e04be67655e5f99c79089ad707ae70791965a778bdd2228459b41e567b7b5ca",
+       "ownerNonce": "7",
+       "recoveryNonce": "2",
+       "pendingRecovery": null,
+       "pendingRecoveryKey": null,
+       "grants": [
+        {
+         "grantId": "0x71b94a5011ed2a56cb43704dbe78337c98d1d85515fa5835fbefe7b9ef4dce41",
+         "operatorKeyHash": "0x2800b7473ef709a2d6f2285c94ca5235102224301a9dea0fbacb082b82bb8966",
+         "spent": "220000000",
+         "totalAllowance": "250000000",
+         "maxPerPayment": "100000000",
+         "revoked": true,
+         "epoch": 0,
+         "live": false
+        },
+        {
+         "grantId": "0x214c0a0312253fa43a20f395bafd01792a7de87d8a7370dea39437580dd06592",
+         "operatorKeyHash": "0x2800b7473ef709a2d6f2285c94ca5235102224301a9dea0fbacb082b82bb8966",
+         "spent": "5000000",
+         "totalAllowance": "250000000",
+         "maxPerPayment": "100000000",
+         "revoked": false,
+         "epoch": 0,
+         "live": false
+        },
+        {
+         "grantId": "0x6f34e548b7835d24a1c3761a8bdf01b49c153325c108741d4eeab922f3673b66",
+         "operatorKeyHash": "0xf6b0f1657f8d5987d564f70c45700b2a50e4203a1f3b57269edbbca42014c72c",
+         "spent": "0",
+         "totalAllowance": "250000000",
+         "maxPerPayment": "100000000",
+         "revoked": false,
+         "epoch": 1,
+         "live": true
+        }
+       ]
+      },
+      "key": true
+     },
+     {
+      "step": "operator pays bob 7 under the recovered account",
+      "ok": true,
+      "tx": "0xcd7b0557b97098555c6db392e3fb22f6c2c0e05f3f21543a78c9d30c7417ebb8",
+      "block": "163123045",
+      "gasUsed": "1835548",
+      "call": "pay",
+      "time": 1796852565,
+      "after": {
+       "epoch": 1,
+       "ownerKeyHash": "0xde444753de32ea31002b5dc5097fab83d1a61461746111ea46afd91d3ea8199f",
+       "recoveryKeyHash": "0x1e04be67655e5f99c79089ad707ae70791965a778bdd2228459b41e567b7b5ca",
+       "ownerNonce": "7",
+       "recoveryNonce": "2",
+       "pendingRecovery": null,
+       "pendingRecoveryKey": null,
+       "grants": [
+        {
+         "grantId": "0x71b94a5011ed2a56cb43704dbe78337c98d1d85515fa5835fbefe7b9ef4dce41",
+         "operatorKeyHash": "0x2800b7473ef709a2d6f2285c94ca5235102224301a9dea0fbacb082b82bb8966",
+         "spent": "220000000",
+         "totalAllowance": "250000000",
+         "maxPerPayment": "100000000",
+         "revoked": true,
+         "epoch": 0,
+         "live": false
+        },
+        {
+         "grantId": "0x214c0a0312253fa43a20f395bafd01792a7de87d8a7370dea39437580dd06592",
+         "operatorKeyHash": "0x2800b7473ef709a2d6f2285c94ca5235102224301a9dea0fbacb082b82bb8966",
+         "spent": "5000000",
+         "totalAllowance": "250000000",
+         "maxPerPayment": "100000000",
+         "revoked": false,
+         "epoch": 0,
+         "live": false
+        },
+        {
+         "grantId": "0x6f34e548b7835d24a1c3761a8bdf01b49c153325c108741d4eeab922f3673b66",
+         "operatorKeyHash": "0xf6b0f1657f8d5987d564f70c45700b2a50e4203a1f3b57269edbbca42014c72c",
+         "spent": "7000000",
+         "totalAllowance": "250000000",
+         "maxPerPayment": "100000000",
+         "revoked": false,
+         "epoch": 1,
+         "live": true
+        }
+       ]
+      },
+      "key": true
+     },
+     {
+      "step": "recovered owner withdraws everything left",
+      "ok": true,
+      "tx": "0xbd753eda317a6819fb9949d28df0438c8947383d6c5baa42372dc8f671d87087",
+      "block": "163123062",
+      "gasUsed": "1840662",
+      "call": "withdraw",
+      "time": 1796852569,
+      "after": {
+       "epoch": 1,
+       "ownerKeyHash": "0xde444753de32ea31002b5dc5097fab83d1a61461746111ea46afd91d3ea8199f",
+       "recoveryKeyHash": "0x1e04be67655e5f99c79089ad707ae70791965a778bdd2228459b41e567b7b5ca",
+       "ownerNonce": "8",
+       "recoveryNonce": "2",
+       "pendingRecovery": null,
+       "pendingRecoveryKey": null,
+       "grants": [
+        {
+         "grantId": "0x71b94a5011ed2a56cb43704dbe78337c98d1d85515fa5835fbefe7b9ef4dce41",
+         "operatorKeyHash": "0x2800b7473ef709a2d6f2285c94ca5235102224301a9dea0fbacb082b82bb8966",
+         "spent": "220000000",
+         "totalAllowance": "250000000",
+         "maxPerPayment": "100000000",
+         "revoked": true,
+         "epoch": 0,
+         "live": false
+        },
+        {
+         "grantId": "0x214c0a0312253fa43a20f395bafd01792a7de87d8a7370dea39437580dd06592",
+         "operatorKeyHash": "0x2800b7473ef709a2d6f2285c94ca5235102224301a9dea0fbacb082b82bb8966",
+         "spent": "5000000",
+         "totalAllowance": "250000000",
+         "maxPerPayment": "100000000",
+         "revoked": false,
+         "epoch": 0,
+         "live": false
+        },
+        {
+         "grantId": "0x6f34e548b7835d24a1c3761a8bdf01b49c153325c108741d4eeab922f3673b66",
+         "operatorKeyHash": "0xf6b0f1657f8d5987d564f70c45700b2a50e4203a1f3b57269edbbca42014c72c",
+         "spent": "7000000",
+         "totalAllowance": "250000000",
+         "maxPerPayment": "100000000",
+         "revoked": false,
+         "epoch": 1,
+         "live": true
+        }
+       ]
+      },
+      "key": true
+     }
+    ]
+   }
+  ]
+ },
+ "final": {
+  "account": {
+   "chainId": 46630,
+   "account": "0x86491E3628a6d48C217B53200c22eB5B50cAA3C3",
+   "verifier": "0xf492c54600637d7039676141699011237E59061B",
+   "factory": "0x34f851113eedfd741103Ed0b873FAa00ec3de5CA",
+   "registry": "0x8C5A75b29c88145260E836d6FF120fbe989E93Ac",
+   "epoch": 1,
+   "recoveryDelay": 60,
+   "ownerKeyHash": "0xde444753de32ea31002b5dc5097fab83d1a61461746111ea46afd91d3ea8199f",
+   "recoveryKeyHash": "0x1e04be67655e5f99c79089ad707ae70791965a778bdd2228459b41e567b7b5ca",
+   "ownerNonce": "8",
+   "recoveryNonce": "2",
+   "pendingRecovery": null,
+   "pendingRecoveryKey": null
+  },
+  "balances": {
+   "account": "0",
+   "alice": "95000000",
+   "bob": "137000000",
+   "mallory": "0"
+  },
+  "nativeBalanceOfAccount": "0"
+ },
+ "verification": {
+  "command": "node pqaccount-verify.mjs --rpc https://rpc.testnet.chain.robinhood.com --chain 46630 --account 0x86491E3628a6d48C217B53200c22eB5B50cAA3C3",
+  "get": "curl -fsSLO https://www.grift.world/docs/pq-accounts/release/tools/pqaccount-verify.mjs",
+  "fromBlock": "163121632",
+  "fromBlockNote": "the verifier starts here by default: the block the key registry was deployed in, from the deployments list it ships with",
+  "report": "/docs/pq-accounts/evidence/46630-v2.verify.json",
+  "run": "/docs/pq-accounts/evidence/46630-v2.json"
+ },
+ "sourceVerification": {
+  "note": "The five contracts with Solidity source are verified on Sourcify (exact match: bytecode and metadata hash) and on the testnet explorer.",
+  "settings": "solc 0.8.30+commit.73712a01, via IR, optimizer 1,000,000 runs, EVM cancun; built from revision b2e31112",
+  "checkedAt": "2026-12-09T21:45:12Z"
+ },
+ "lean": {
+  "about": "A Lean 4 model of the account rules, written by hand from the specification. The theorems are about that model.",
+  "proved": [
+   "The owner key changes only by a rotation the current owner key signed, or by finalizing a recovery that the current recovery key started, after its delay.",
+   "For every grant, total spent never exceeds the allowance, and every accepted payment is to a listed recipient and within the per-payment limit. This holds across operator key replacement.",
+   "A key that is neither the owner key nor the recovery key can do one thing: pay under a grant that names it.",
+   "A revoked grant never pays again, a recovery ends every grant, and a signed message is accepted at most once.",
+   "A message presented after its signed deadline is rejected and changes nothing.",
+   "Every key an account holds was registered first."
+  ],
+  "limits": "The proof is about the model, not the deployed bytecode. The model treats ML-DSA-65 as an ideal signature and does not cover the verifier, the key registry's arithmetic, the EVM or the compiler. The link between model and contract is a differential test, which is testing, not proof."
+ },
+ "limitations": [
+  "Unaudited. The contracts, the vendored ML-DSA-65 verifier and the tools have had no professional security review. A second AI review is not an audit.",
+  "Testnet only, with a test token that has no value. Do not send real funds to any of this.",
+  "The chain itself is not post-quantum: transactions are still sent by ordinary ECDSA relayers, and consensus and bridges are classical. What is post-quantum here is who may authorize what the account does.",
+  "The key registry refuses malformed and all-zero keys. It cannot tell whether a key was generated honestly, or whether anyone holds its secret. Generate keys with the tool, on a machine you trust.",
+  "Recovery replaces lost or exposed keys after a delay. It does not bring back tokens already paid out, and an attacker who holds the owner key can withdraw before any recovery completes. Whoever holds the recovery key can take the account after the delay unless the owner cancels.",
+  "A relayer pays gas and sees the signed message; it cannot change it, but it can decline to send it. An ML-DSA-65 check costs about 1.8 million gas, and registering a key about 10 million.",
+  "Source verification shows that deployed code matches published source. It says nothing about whether that source is correct."
+ ],
+ "history": {
+  "note": "Version 1 was deployed and run on 2026-12-09 before the key registry and signed deadlines existed. It is kept as a record and is superseded: its accounts accept a key from its 38,112-byte expanded form without checking how that form was made.",
+  "v1": {
+   "protocol": "grift.world/pq-account/v1",
+   "account": "0x4d6501993516bB232411621e8907A871b0fb4412",
+   "factory": "0x20eFe5d9BF70D6acb654A35a417d30b8df67d996",
+   "implementation": "0xa6f6961C3d73496B654AD4D2d7926A904e536B36",
+   "verifier": "0x1121f60c90C9D022125FB99C676A66ee5bF8E082",
+   "helper": "0x92Aa4CDDaD1E90e6e07123BE63658669249d91F6",
+   "token": "0xbae2a9eab1e1574d9954ab55896cdd53806ae404",
+   "accepted": 23,
+   "deliberateReverts": 32,
+   "verifierChecks": {
+    "passed": 90,
+    "failed": 0
+   },
+   "revision": "9cfee3b8ab2b10f801d4a13b54653104ff5defd1",
+   "verify": "needs the version 1 tools (revision dfbb3ba8) and --from-block 163098900",
+   "source": "The four version 1 contracts with Solidity source are verified on Sourcify (exact match), built from revision dfbb3ba8 with the same settings.",
+   "run": "/docs/pq-accounts/evidence/46630.json",
+   "report": "/docs/pq-accounts/evidence/46630.verify.json"
+  }
+ }
+}

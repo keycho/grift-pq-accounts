@@ -1,0 +1,72 @@
+{
+  "name": "grift-pq-accounts",
+  "version": "0.1.0",
+  "description": "Developer tooling for GRIFT PQ accounts: token accounts on an EVM chain whose owner, operator and recovery keys are ML-DSA-65 (FIPS 204) keys verified on chain. Testnet only. Unaudited.",
+  "type": "module",
+  "license": "MIT",
+  "author": "GRIFT contributors",
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./client": "./src/client.js",
+    "./protocol": "./src/protocol.js",
+    "./mldsa": "./src/mldsa.js",
+    "./keystore": "./src/keystore.js",
+    "./audit": "./src/audit.js",
+    "./signer": "./src/signer.js",
+    "./model": "./src/model.js",
+    "./network": "./src/network.js",
+    "./pins.json": "./src/data/pins.json",
+    "./deployments.json": "./src/data/deployments.json",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "pq-account": "bin/pq-account.mjs",
+    "pq-account-signer": "bin/pq-account-signer.mjs",
+    "pq-account-mcp": "bin/pq-account-mcp.mjs",
+    "pq-account-verify": "bin/pq-account-verify.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "contracts",
+    "docs",
+    "evidence",
+    "examples",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md",
+    "THIRD-PARTY.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "ml-dsa",
+    "fips-204",
+    "post-quantum",
+    "evm",
+    "mcp",
+    "agent",
+    "testnet"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.1",
+    "@noble/hashes": "1.8.0",
+    "@noble/post-quantum": "0.7.1",
+    "viem": "2.58.10",
+    "zod": "4.6.7"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/keycho/grift-pq-accounts.git"
+  },
+  "homepage": "https://www.grift.world/quantum/accounts",
+  "bugs": {
+    "url": "https://github.com/keycho/grift-pq-accounts/issues"
+  }
+}
